@@ -1,0 +1,10 @@
+daqp
+matplotlib
+numpy
+osqp
+qpalm
+scipy
+
+# Build dependencies for the repository's native Python bindings.
+pybind11
+setuptools

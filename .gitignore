@@ -1,0 +1,12 @@
+lib/*
+__pycache__
+__pycache__/*
+*.so
+build/*
+plots/*
+*results*
+plots
+*/results/*
+.DS_store
+*egg-info*
+*tables*
