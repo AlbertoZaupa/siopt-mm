@@ -11,7 +11,7 @@ Otherwise, make sure you clone the mpcblas source code by running:
 ```
 git submodule update --init
 ```
-Setup a Python interpreter with the dependencies listed in [requirements.txt](requirements.txt). This step should be performed before building the solvers, which include Python adapters based on ``pybind11``.
+Setup a Python interpreter with the dependencies listed in [requirements.txt](requirements.txt). This step should be performed before building the solver, which includes a Python adapter based on ``pybind11``.
 
 Now you can build the solver by running from the top level directory
 ```
@@ -28,5 +28,5 @@ In the above ``--solver admm`` denotes per-constraint adaptive ADMM solver, and 
 ## A few notes on the solver
 The repository actually implements both the QP solver based on per-constraint adaptive ADMM described in the paper, and an AVI solver based on the same algorithm, which extends naturally to this more general case.
 
-Furthermore, we provide an update rule not discussed in the paper, called "cr" (complementarity residual). This rule appears to be more effective in general compared to "rb" (the equivalent of $\Psi_1$ in the paper), although no significant difference is observed of MM.
+Furthermore, we provide an update rule not discussed in the paper, called "cr" (complementarity residual). This rule appears to be more effective in general compared to "rb" (the equivalent of $\Psi_1$ in the paper), although no significant difference is observed on MM.
 
