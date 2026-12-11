@@ -8,7 +8,7 @@ from time import perf_counter
 import daqp
 import numpy as np
 from avisolver.admm import solve_qp
-from benchmarks.utils import *
+from mm_dense.utils import *
 from scipy.io import loadmat
 from scipy.sparse import csc_matrix
 
