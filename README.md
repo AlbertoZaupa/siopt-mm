@@ -1,5 +1,15 @@
 This repository provides the code for the Maros--Mészáros benchmark in the paper
-
+```bibtex
+@article{zaupa2026accelerating,
+  title   = {Accelerating Convergence of {ADMM} for Quadratic
+             Programming through Per-Constraint Penalty Adaptation},
+  author  = {Zaupa, Alberto and Johansson, Mikael},
+  journal = {arXiv preprint arXiv:2612.18827},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.18827},
+  url     = {https://arxiv.org/abs/2612.18827}
+}
+```
 In particular here you can find the solver code (implemented in C), together with its dense linear algebra backend, supporting supporting Arm-NEON or x86-AVX2 CPU architectures. **At the moment the code can only be run on Linux/MacOS, and if you CPU implements one of such architectures.**
 
 ## Installation and running the bench
